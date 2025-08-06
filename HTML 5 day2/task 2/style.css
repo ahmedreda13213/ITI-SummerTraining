@@ -1,0 +1,17 @@
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+ }
+ 
+ 
+ canvas {
+      border: 1px solid black;
+      display: block;
+      margin-bottom: 10px;
+    }
+    .controls {
+      display: flex;
+      text-align: center;
+     
+    }

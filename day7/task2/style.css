@@ -1,0 +1,23 @@
+* {
+    margin:0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  padding: 40px;
+  background-color: #f0f0f0;
+}
+
+.box {
+ display: inline-block;       
+  width: 200px;
+  height: 200px;
+  background-color: #3498db;
+  color: white;
+  font-size: 20px;
+  margin-right: 10px;          
+  text-align: center;
+  line-height: 200px;       
+
+  margin-bottom: 10px;
+}
